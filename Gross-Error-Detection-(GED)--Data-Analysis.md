@@ -1,5 +1,5 @@
-# Gross Error Detection Benchmark Problems =
-## Gross Error Detection (GED) in time varying systems== 
+# Gross Error Detection Benchmark Problems 
+## Gross Error Detection (GED) in time varying systems 
 
  The aim of this problems is to test:
  * Different types of gross errors: constant bias, drifting bias, leakings and a combination of them.
@@ -67,10 +67,10 @@ The leaking block is basically a subtraction and a check to avoid negative flows
 
 The dynamic system behaves as the following: 
 
-    At time t0 where all flow is by-passed to streams 4 and 7.
-    At time t1, the bypass valve is closed and the inlet valve of tank 1 is opened.
-    At time t2, the valve to tank 1 is closed and inlet valve to tank 2 is opened.
-    At time t3, the inlet valves of tank 1 and 2 are closed and by-pass valve is opened.
+* At time t0 where all flow is by-passed to streams 4 and 7.
+* At time t1, the bypass valve is closed and the inlet valve of tank 1 is opened.
+* At time t2, the valve to tank 1 is closed and inlet valve to tank 2 is opened.
+* At time t3, the inlet valves of tank 1 and 2 are closed and by-pass valve is opened.
 
 
 ### 2 Tanks Problem Parameters 
@@ -83,6 +83,8 @@ In the "ss_leaking" folder, the individual leakings starts at time = 0 s have a 
 
 In the "ss_multiple_ge" folder, the multiple gross errors are added at the start of the simulation according to the following table:
 
+***
+
 || Scenario || Leaking (magnitude) || Bias (magnitude) ||
 || 1        || - || S1 (-3); S6 (5) ||  
 || 2        || Mixer (4) || S2(5)   || 
@@ -92,11 +94,15 @@ In the "ss_multiple_ge" folder, the multiple gross errors are added at the start
  * ss_miscalibration: steady_state with sensor miscalibration.
 
 In the "ss_miscalibration" folder, we have a second order polynomial to represent the output behaviour of the sensor according to the table :
-
-||           || S1 || S2   || S3    || S4   || S5  || S6    || S7    || S8    ||
-|| constant  || 0.5|| -0.5 ||3      ||-0.5  || 0   || -1    || -2    || 3.5   ||
-|| linear    ||1.3 || 0.8  || -0.2  ||0.1   || 0.8 || 1.2   ||  0    || -1.3  ||
-|| quadratic ||-0.06||0.05 || 0.05  ||0.15  || 0.06|| -0.03 ||  0.1  || 0.11  ||
+***
+|           | S1 | S2   | S3    | S4   | S5  | S6    | S7    | S8    |
+***
+| constant  | 0.5| -0.5 |3      |-0.5  | 0   | -1    | -2    | 3.5   |
+***
+| linear    |1.3 | 0.8  | -0.2  |0.1   | 0.8 | 1.2   |  0    | -1.3  |
+***
+| quadratic |-0.06|0.05 | 0.05  |0.15  | 0.06| -0.03 |  0.1  | 0.11  |
+***
 
 
 The 2 tanks steady-state diagram is the same as the dynamic, but with a very "fast" dynamic behaviour in the tanks and by-pass.
@@ -146,10 +152,15 @@ Beyond, the reactor changes it operating point from 11 to 13 units at time = 150
 
 In the "ss_miscalibration" folder, we have 6 diagrams, each one with sensors wit miscalibration according to a second order polynomial to represent the output behaviour of the sensor according to the table :
 
+***
 ||           || S1 || S2   || S3   || S4   || S5 || S6   || 
+***
 || constant  || -2 || 5    || -0.3 || 1   || -1  || 0.5  || 
+***
 || linear    || 5 ||  -0.2 || -3   || 3   || 0.8 || 1.2  || 
+***
 || quadratic ||-0.3|| 0    || 0.2  ||-0.2 || 0.1 || -0.1 || 
+***
 
 
 Beyond, the reactor starts with initial flow of 11 units, at time = 150s it changes its operating point to 13 units and at time = 300s it changes again its operating point to 9 units in all diagrams.
