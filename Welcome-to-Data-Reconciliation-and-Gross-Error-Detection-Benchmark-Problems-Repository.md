@@ -135,10 +135,10 @@ The diagrams of these problemas are the same as "linear/diagrams" folder.
 * nonlinear
 
    * scilab:
-	* 8 nonlinear problems for GED methods testing.
-	* functions: The GED test functions and help funtions.		
+   * 8 nonlinear problems for GED methods testing.
+   * functions: The GED test functions and help funtions.		
 	
-       The diagrams of these problemas are the same as "nonlinear/diagrams" folder in the data reconciliation set.
+       The diagrams of these problems are the same as "nonlinear/diagrams" folder in the data reconciliation set.
 
 * data_analysis
 
@@ -152,8 +152,8 @@ These problems were built using the xcos (simulink version of scilab).
 
 Each folder has 3 subfolders:
 
-      * diagrams: a diagram of the process in the .dia and .png format.
-      * scilab: the scilab implementation.
-      * spreadsheet: a Excel spreadsheet of the data, results or some data handling necessary to run the model.
+   * diagrams: a diagram of the process in the .dia and .png format.
+   * scilab: the scilab implementation.
+   * spreadsheet: a Excel spreadsheet of the data, results or some data handling necessary to run the model.
 
 The implementation detailing can be found for [GEDProblems linear], [GEDDataAnalysis Data_Analysis] and [GEDNonLinear NonLinear] problems.
