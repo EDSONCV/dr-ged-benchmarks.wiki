@@ -84,7 +84,6 @@ In the "ss_leaking" folder, the individual leakings starts at time = 0 s have a 
 In the "ss_multiple_ge" folder, the multiple gross errors are added at the start of the simulation according to the following table:
 
 
----
 Scenario 1:
 
 Leaking (magnitude): - 
@@ -222,87 +221,82 @@ In the "ss_miscalibration" folder, we have 6 diagrams, each one with sensors wit
 
 Sensor behaviour: constant
 
-S1:  
+S1:  -2 
 
-S2:  
+S2:  5 
 
-S3:  
+S3:  -0.3 
 
-S4: 
+S4:  1
 
-S5:   
+S5:  -1  
 
-S6:     
-
-S7:  
-
-S8:  
+S6:  0.5   
 
 
 Sensor behaviour: linear
 
-S1:  
 
-S2:  
+S1: 5 
 
-S3:  
+S2:  -0.2
 
-S4: 
+S3:  -3
 
-S5:   
+S4: 3
 
-S6:     
+S5:  0.8 
 
-S7:  
-
-S8:  
+S6:  1.2   
 
 
 Sensor behaviour: quadratic
 
-S1:  
+S1: -0.3
 
-S2:  
+S2:  0
 
-S3:  
+S3:  0.2
 
-S4: 
+S4: -0.2
 
-S5:   
+S5:   0.1
 
-S6:     
-
-S7:  
-
-S8:  
-
-
-
-***
-||           || S1 || S2   || S3   || S4   || S5 || S6   || 
-***
-|| constant  || -2 || 5    || -0.3 || 1   || -1  || 0.5  || 
-***
-|| linear    || 5 ||  -0.2 || -3   || 3   || 0.8 || 1.2  || 
-***
-|| quadratic ||-0.3|| 0    || 0.2  ||-0.2 || 0.1 || -0.1 || 
-***
-
+S6:  -0.1   
 
 Beyond, the reactor starts with initial flow of 11 units, at time = 150s it changes its operating point to 13 units and at time = 300s it changes again its operating point to 9 units in all diagrams.
 
 
 In the "ss_multiple_ge" folder, the multiple gross errors are added at the start of the simulation according to the following table:
 
-|| Scenario || Leaking (magnitude) || Bias (magnitude) ||
-|| 1        || - || S1 (5); S5 (-3) ||  
-|| 2        || - || S3(-4); S6 (3)   || 
-|| 3        ||Recycle (4) || S1 (4)  ||
-|| 4        || Reactor(3) || S4(-3) ||
+Scenario 1:
 
+Leaking (magnitude): - 
+
+Bias (magnitude): S1 (5); S5 (-3)
+
+Scenario 2:
+
+Leaking (magnitude):  -
+
+Bias (magnitude):  S3(-4); S6 (3)  
+
+
+Scenario 3:
+
+Leaking (magnitude): Recycle (4)
+
+Bias (magnitude): S1 (4)
+
+
+Scenario 4:
+
+Leaking (magnitude):Reactor(3)
+
+Bias (magnitude):S4(-3)
 
 In the dynamic folder we have some different configurations. In all sub-folders in the dynamic cases, the reactor operating point change start as 250s instead of 150s (as in steady state).
 
-In the drifting bias folder the drifting bias starts at 300s and it is not suppresed (as in steady-state case).
+In the drifting bias folder the drifting bias starts at 300s and it is not suppressed (as in steady-state case).
 
 All the other configurations keeps the same.
