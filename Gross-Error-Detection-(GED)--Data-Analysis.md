@@ -83,27 +83,95 @@ In the "ss_leaking" folder, the individual leakings starts at time = 0 s have a 
 
 In the "ss_multiple_ge" folder, the multiple gross errors are added at the start of the simulation according to the following table:
 
-***
 
-|| Scenario || Leaking (magnitude) || Bias (magnitude) ||
-|| 1        || - || S1 (-3); S6 (5) ||  
-|| 2        || Mixer (4) || S2(5)   || 
-|| 3        ||Tank 1 (4) || S8 (5)  ||
-|| 4        || By-pass(3) || S5(-3); S3(5) ||
+---
+Scenario 1:
+
+Leaking (magnitude): - 
+
+Bias (magnitude): S1 (-3); S6 (5)   
+
+
+Scenario 2:
+
+Leaking (magnitude):  Mixer (4)
+
+Bias (magnitude):  S2(5) 
+
+
+Scenario 3:
+
+Leaking (magnitude): Tank 1 (4)
+
+Bias (magnitude): S8 (5)
+
+
+Scenario 4:
+
+Leaking (magnitude):By-pass(3)
+
+Bias (magnitude):S5(-3); S3(5)
+
 
  * ss_miscalibration: steady_state with sensor miscalibration.
 
 In the "ss_miscalibration" folder, we have a second order polynomial to represent the output behaviour of the sensor according to the table :
-***
-|           | S1 | S2   | S3    | S4   | S5  | S6    | S7    | S8    |
-***
-| constant  | 0.5| -0.5 |3      |-0.5  | 0   | -1    | -2    | 3.5   |
-***
-| linear    |1.3 | 0.8  | -0.2  |0.1   | 0.8 | 1.2   |  0    | -1.3  |
-***
-| quadratic |-0.06|0.05 | 0.05  |0.15  | 0.06| -0.03 |  0.1  | 0.11  |
-***
 
+Sensor behaviour: constant
+
+S1:  0.5
+
+S2:  -0.5
+
+S3:  3
+
+S4: -0.5
+
+S5:  0  
+
+S6:  -1    
+
+S7:  -2
+
+S8:  3.5  
+
+
+Sensor behaviour: linear
+
+S1: 1.3 
+
+S2: 0.8 
+
+S3: -0.2 
+
+S4: 0.1  
+
+S5:  0.8
+
+S6:  1.2  
+
+S7:  0    
+
+S8: -1.3 
+
+
+Sensor behaviour: quadratic
+
+S1: -0.06
+
+S2: 0.05 
+
+S3: 0.05
+
+S4: 0.15 
+
+S5: 0.06
+
+S6:  -0.03 
+
+S7:  0.1  
+
+S8: 0.11  
 
 The 2 tanks steady-state diagram is the same as the dynamic, but with a very "fast" dynamic behaviour in the tanks and by-pass.
 
@@ -151,6 +219,64 @@ In the leakings diagrams, a leak is introduced individually in the equipments:
 Beyond, the reactor changes it operating point from 11 to 13 units at time = 150s in all diagrams.
 
 In the "ss_miscalibration" folder, we have 6 diagrams, each one with sensors wit miscalibration according to a second order polynomial to represent the output behaviour of the sensor according to the table :
+
+Sensor behaviour: constant
+
+S1:  
+
+S2:  
+
+S3:  
+
+S4: 
+
+S5:   
+
+S6:     
+
+S7:  
+
+S8:  
+
+
+Sensor behaviour: linear
+
+S1:  
+
+S2:  
+
+S3:  
+
+S4: 
+
+S5:   
+
+S6:     
+
+S7:  
+
+S8:  
+
+
+Sensor behaviour: quadratic
+
+S1:  
+
+S2:  
+
+S3:  
+
+S4: 
+
+S5:   
+
+S6:     
+
+S7:  
+
+S8:  
+
+
 
 ***
 ||           || S1 || S2   || S3   || S4   || S5 || S6   || 
