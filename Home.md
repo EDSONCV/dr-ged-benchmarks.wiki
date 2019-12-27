@@ -145,7 +145,7 @@ Each folder has 3 sobfolders:
 * scilab: the scilab implementation.
 * spreadsheet: a Excel spreadsheet of the data, results or some data handling necessary to run the model.
 
-Data Reconciliation problems description can be found [DataReconciliationProblems 	here]
+Data Reconciliation problems description can be found [here](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Data-Reconciliation-(DR)-Problems)
 
 ### GED (Gross Error Detection)
 
