@@ -16,13 +16,9 @@ To install the benchmark problems, one should download the latest version of the
 
 If one is familiar with SVN version control system, it can be "checked out" at the "source" tab, that will have a link to the checkout command. It can also be used GIT version control system.
 
-The zipped version of the benchmark set are referred by its version and by SVN revision, such as:
+The zipped version of the benchmark set are always the latest one:
 
-dr-ged-benchmarks-0.1.52.zip
-
-dr-ged-benchmarks-verson1.version2.Revision.zip
-
-The correct revision number must be cited in publications, while the version is just a "nickname" of the package.
+dr-ged-benchmarks-master.zip
 
 ###  2. Scilab Install
 
