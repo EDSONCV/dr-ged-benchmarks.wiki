@@ -16,13 +16,9 @@ To install the benchmark problems, one should download the latest version of the
 
 If one is familiar with SVN version control system, it can be "checked out" at the "source" tab, that will have a link to the checkout command. It can also be used GIT version control system.
 
-The zipped version of the benchmark set are referred by its version and by SVN revision, such as:
+The zipped version of the benchmark set are always the latest one:
 
-dr-ged-benchmarks-0.1.52.zip
-
-dr-ged-benchmarks-verson1.version2.Revision.zip
-
-The correct revision number must be cited in publications, while the version is just a "nickname" of the package.
+dr-ged-benchmarks-master.zip
 
 ###  2. Scilab Install
 
@@ -145,7 +141,7 @@ Each folder has 3 sobfolders:
 * scilab: the scilab implementation.
 * spreadsheet: a Excel spreadsheet of the data, results or some data handling necessary to run the model.
 
-Data Reconciliation problems description can be found [DataReconciliationProblems 	here]
+Data Reconciliation problems description can be found [here](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Data-Reconciliation-(DR)-Problems)
 
 ### GED (Gross Error Detection)
 
@@ -182,5 +178,5 @@ Each folder has 3 subfolders:
    * scilab: the scilab implementation.
    * spreadsheet: a Excel spreadsheet of the data, results or some data handling necessary to run the model.
 
-The implementation detailing can be found for [GEDProblems linear], [GEDDataAnalysis Data_Analysis] and [GEDNonLinear NonLinear] problems.
+The implementation detailing can be found for [data analysis](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Gross-Error-Detection-(GED)--Data-Analysis), [linear problems](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Gross-Error-Detection-(GED)--Linear-Problems) and [nonLinear problemas](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Gross-Error-Detection-(GED)--Non-Linear-Problems) .
 
