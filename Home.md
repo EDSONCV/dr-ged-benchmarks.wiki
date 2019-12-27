@@ -182,5 +182,5 @@ Each folder has 3 subfolders:
    * scilab: the scilab implementation.
    * spreadsheet: a Excel spreadsheet of the data, results or some data handling necessary to run the model.
 
-The implementation detailing can be found for [GEDProblems linear], [GEDDataAnalysis Data_Analysis] and [GEDNonLinear NonLinear] problems.
+The implementation detailing can be found for [data analysis](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Gross-Error-Detection-(GED)--Data-Analysis), [linear problems](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Gross-Error-Detection-(GED)--Linear-Problems) and [nonLinear problemas](https://github.com/EDSONCV/dr-ged-benchmarks/wiki/Gross-Error-Detection-(GED)--Non-Linear-Problems) .
 
